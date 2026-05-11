@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="chapter-id" content="chapter1">
+  <title>Chapter 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+      <h1>Space Adventure</h1>
+    </div>
+  </header>
+
+  <div class="story">
+    <div class="subtitle-cell"><h2>Chapter 1: Blast Off!</h2></div>
+
+    <p>
+     Wow, this is so exciting! You’re part of UAlbany’s first class of undergraduate astronauts in the brand-new space exploration program. 
+     There’s just one last assignment to complete before you can graduate. You must blast off into space and write a report on a brand-new discovery! 
+     As you squeeze into the spaceship, you wave to your fellow classmates- Jerane, Arden, and Marina. The four of you will be the crew for this adventure. 
+     You hold hands and brace yourselves as the spaceship counts down for launch...
+    </p>
+
+    <div class="countdown" aria-live="polite" id="countdown">
+      Blast off in <span class="timer" id="timer">10</span> seconds.
+    </div>
+
+    <div class="choices" id="choices">
+      <a href="chapter2A.html"><button class="choices-button" id="choice-moon">Go to the Moon</button></a>
+      <a href="chapter2B.html"><button class="choices-button" id="choice-mars">Go to Mars</button></a>
+    </div>
+
+    <footer class="nav">
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="all-chapters.html">All Chapters</a></li>
+          <li><a href="meet-the-team.html">Meet the Team</a></li>
+        </ul>
+      </nav>
+    </footer>
+  </div>
+
+  <!-- visit marker and page-specific JS -->
+  <script src="js/visit.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,252 @@
+:root{
+  --pink-accent: #d295bf;
+  --deep-blue: #29274c;
+  --border-blue: #4a5ed0;
+  --button-purple: #8f5bbe;
+  --white: #ffffff;
+}
+
+body{
+  font-family: Helvetica, Arial, sans-serif;
+  background-color: #29274c;
+  margin: 0;
+  padding: 0;
+  color: var(--white);
+  line-height: 1.6;
+}
+
+header{
+  display: flex;
+  margin: auto;
+  text-align: center;
+  padding: 1rem 5%;
+  background: #29274c;
+  position: sticky;
+  top: 0;
+}
+
+.logo{
+  margin: auto;
+  text-align: center;
+}
+
+h1{
+  font-size: 2.2rem;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.story{
+  width: 60%;
+  margin: auto;
+  text-align: center;
+  background-color: var(--deep-blue);
+  border: 3px solid var(--border-blue);
+  border-radius: 8px;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+.subtitle-cell{
+  background-color: var(--border-blue);
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  font-weight: bold;
+
+}
+.teammate {
+  border-top: 1px solid var(--pink-accent);
+}
+
+.teammate-name{
+  color: var(--pink-accent);
+  font-weight: bold;
+}
+
+.choices{
+  margin: 20px;
+  margin-top: 35px;
+  padding: 10px;
+}
+
+.choices-button{
+  background-color: var(--button-purple);
+  color: var(--white);
+  border: 4px solid var(--white);
+  padding: 12px 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-transform: uppercase;
+  margin-right: 10px;
+}
+
+.choices-button:hover{
+  color: var(--deep-blue);
+  background: #d295bf;
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+.choices a{
+  color: var(--white);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer{
+  margin-top: 50px;
+}
+
+footer nav{
+  background-color: var(--pink-accent);
+  padding: 20px;
+  text-align: center;
+  border-radius: 1rem;
+}
+
+footer nav ul{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+footer nav a{
+  color: var(--deep-blue);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer nav a:hover{
+  color: var(--white);
+}
+
+/* All chapters grid */
+.chapter-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  border-bottom: 1px solid var(--border-blue);
+  padding-bottom: 20px;
+}
+
+/* chapter card */
+.chapter-card{
+  background: linear-gradient(180deg,#3a3a6a,#2f2e55);
+  padding: 12px;
+  border-radius: 8px;
+  border: 2px solid rgba(255,255,255,0.06);
+  text-align: left;
+}
+
+.chapter-card a{
+  color: var(--white);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* visited card style */
+.chapter-card.visited{
+  outline: 3px solid #9be6a1;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+  opacity: 1;
+}
+
+/* status text inside card */
+.chapter-card .status{
+  float: right;
+  font-weight: bold;
+}
+
+/* progress wrap */
+.progress-wrap{
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+/* progress bar */
+.progress-bar{
+  background: #ddd;
+  border-radius: 8px;
+  height: 12px;
+  overflow: hidden;
+}
+
+.progress-fill{
+  height: 100%;
+  background: linear-gradient(90deg,#8f5bbe,#4a5ed0);
+  transition: width 400ms ease;
+}
+
+/* ending badges */
+.ending-badge{
+  background: linear-gradient(90deg,#f5d77a,#ffd76a);
+  color: #111;
+  padding: 8px 10px;
+  border-radius: 8px;
+  margin: 8px 0;
+  font-weight: bold;
+}
+
+.dead-badge{
+  background: linear-gradient(90deg,#e07a7a,#ff9a9a);
+  color: #111;
+  padding: 8px 10px;
+  border-radius: 8px;
+  margin: 8px 0;
+  font-weight: bold;
+}
+
+/* Reset button */
+.reset-button{
+  margin-top: 18px;
+  background: #fff;
+  color: #333;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 0;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* small success flash */
+.sequence-success{
+  animation: flashBg 300ms ease;
+}
+@keyframes flashBg {
+  0% { background-color: #29274c; }
+  50% { background-color: #2a4b2a; }
+  100% { background-color: #29274c; }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .story { width: 90%; }
+  .choices a { display: block; margin-bottom: 10px; }
+}
+
+/* Countdown / choices-disabled styles moved from inline CSS */
+.countdown {
+  margin: 18px 0;
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+.countdown .timer {
+  display: inline-block;
+  min-width: 2.4rem;
+  text-align: center;
+}
+.choices a.disabled {
+  pointer-events: none;
+  opacity: 0.5;
+}

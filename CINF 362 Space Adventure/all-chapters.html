@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All Chapters</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<h1>Space Adventure</h1>
+</div>
+</header>
+
+<div class="story">
+
+<div class="subtitle-cell">
+<h2>All Chapters</h2>
+</div>
+
+<p>
+Track your progress through the adventure.
+Visited chapters and unlocked endings will appear automatically.
+</p>
+
+<div class="chapter-grid">
+
+<div class="chapter-card" id="chapter1">
+<a href="index.html">Chapter 1: Blast Off!</a>
+<span class="status"></span>
+</div>
+
+<div class="chapter-card" id="chapter2a">
+<a href="chapter2A.html">Chapter 2-A: Moon Landing</a>
+<span class="status"></span>
+</div>
+
+<div class="chapter-card" id="chapter2b">
+<a href="chapter2B.html">Chapter 2-B: Mars Mission</a>
+<span class="status"></span>
+</div>
+
+<div class="chapter-card" id="chapter3a">
+<a href="chapter3A.html">Chapter 3-A: The Mountains</a>
+<span class="status"></span>
+</div>
+
+<div class="chapter-card" id="chapter3b">
+<a href="chapter3B.html">Chapter 3-B: The Rabbit</a>
+<span class="status"></span>
+</div>
+
+<div class="chapter-card" id="chapter3c">
+<a href="chapter3C.html">Chapter 3-C: Evading the Asteroids</a>
+<span class="status"></span>
+</div>
+
+<div class="chapter-card" id="chapter3d">
+<a href="chapter3D.html">Chapter 3-D: The Asteroid Collision</a>
+<span class="status"></span>
+</div>
+
+<div class="chapter-card" id="chapter4a">
+<a href="chapter4A.html">Chapter 4-A: The Picnic</a>
+<span class="status"></span>
+</div>
+
+<div class="chapter-card" id="chapter4b">
+<a href="chapter4B.html">Chapter 4-B: Secret Village</a>
+<span class="status"></span>
+</div>
+
+<div class="chapter-card" id="chapter4c">
+<a href="chapter4C.html">Chapter 4-C: Searching for Martian Life</a>
+<span class="status"></span>
+</div>
+
+<div class="chapter-card" id="chapter4d">
+<a href="chapter4D.html">Chapter 4-D: A Discovery</a>
+<span class="status"></span>
+</div>
+
+</div>
+
+<div class="subtitle-cell">
+<h2>Unlocked Endings</h2>
+</div>
+
+<div id="ending-list"></div>
+
+<button class="reset-button" onclick="resetProgress()">
+Reset Progress
+</button>
+
+<footer class="nav">
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="all-chapters.html">All Chapters</a></li>
+<li><a href="meet-the-team.html">Meet the Team</a></li>
+</ul>
+</nav>
+</footer>
+
+</div>
+
+<script src="js/all-chapters.js"></script>
+<script>
+function resetProgress(){
+  try { localStorage.clear(); } catch(e) {}
+  location.reload();
+}
+</script>
+
+</body>
+</html>
